@@ -54,3 +54,7 @@ td.stt {
   width: 60px;
   text-align: center;
 }
+@media (max-width: 560px) {
+  .bocuc { grid-template-columns: 1fr; }
+  .bocuc img { margin: 0 auto; }
+}
