@@ -16,7 +16,7 @@ Bài thực hành số 07 tập trung vào việc xây dựng giao diện trang 
 Dựa trên mã nguồn hiện tại, cấu trúc thư mục của dự án được tổ chức như sau:
 
 ```text
-Bai06/
+Bai07/
 ├── index.html              # Tệp mã nguồn HTML chính của trang khuyến mãi
 ├── css/
 │   └── style.css           # Tệp định dạng giao diện (CSS) cho trang web
