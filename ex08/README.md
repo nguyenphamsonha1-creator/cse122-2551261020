@@ -1,4 +1,4 @@
-# Bài 0
+# Bài 08: Cổng thông tin chuyên mục "Ai? Cái gì? Ở đâu?"
 
 ## 👨‍🎓 Thông tin sinh viên
 * **Họ và tên:** Nguyễn Phạm Sơn Hà
