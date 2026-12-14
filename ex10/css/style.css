@@ -1,0 +1,153 @@
+:root {
+  color-scheme: light dark;
+  --primary: #0f766e;
+  --bg: #f1f5f9;
+  --surface: #ffffff;
+  --text: #0f172a;
+  --label: #334155;
+  --border: #cbd5e1;
+  --secondary: #e2e8f0;
+  --secondary-text: #1e293b;
+  --focus: #14b8a6;
+  --on-primary: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f172a;
+    --surface: #1e293b;
+    --text: #f1f5f9;
+    --label: #cbd5e1;
+    --border: #475569;
+    --secondary: #334155;
+    --secondary-text: #f1f5f9;
+  }
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  padding: 24px 12px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+}
+
+.the-form {
+  width: 660px;
+  max-width: 100%;
+  margin: 0 auto;
+  overflow: hidden;
+  background: var(--surface);
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.12);
+}
+
+.the-form header {
+  padding: 20px 26px;
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+h1 {
+  margin-bottom: 6px;
+  font-size: 24px;
+}
+
+header p {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+form {
+  display: grid;
+  gap: 16px;
+  padding: 24px 26px;
+}
+
+.dong-2-cot {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.truong {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.truong label {
+  color: var(--label);
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.truong input,
+.truong select,
+.truong textarea {
+  width: 100%;
+  padding: 10px 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--text);
+  font: inherit;
+  font-size: 16px;
+}
+
+.truong textarea {
+  resize: vertical;
+}
+
+.dong-y {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+}
+
+.nhom-nut {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  padding: 11px 22px;
+  border: none;
+  border-radius: 6px;
+  font: inherit;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.nut-gui {
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+.nut-nhap-lai {
+  background: var(--secondary);
+  color: var(--secondary-text);
+}
+
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+@media (max-width: 560px) {
+  .dong-2-cot {
+    grid-template-columns: 1fr;
+  }
+}
