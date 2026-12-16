@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>In lịch tờ theo Ngày – Tháng – Năm</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <main class="khung-bai">
@@ -15,6 +16,15 @@
     </div>
 
     <p class="chao" id="loi-chao"></p>
+
+    <form id="form-lich">
+      <label>Ngày <input type="number" id="ngay" min="1" max="31" required></label>
+      <label>Tháng <input type="number" id="thang" min="1" max="12" required></label>
+      <label>Năm <input type="number" id="nam" min="1" max="9999" required></label>
+      <button type="submit">In lịch</button>
+    </form>
   </main>
+
+  <script src="js/script.js"></script>
 </body>
 </html>
