@@ -2,12 +2,30 @@
 
 ## Thông tin liên hệ
 - **Tên sinh viên:** Nguyễn Phạm Sơn Hà
+- **Mã sinh viên:** 2551261020
 - **Lớp ngành:** 67TTNT2
 - **Email:** nguyenphamsonha1@gmail.com
 
+## Danh sách bài tập
+
+| Thư mục | Nội dung | Tài liệu |
+| :--- | :--- | :--- |
+| [`ex01/`](./ex01/index.html) | Bài 01: Trang thơ “Bốn mùa” | — |
+| [`ex02/`](./ex02/index.html) | Bài 02: Hành trình Trung Hoa | — |
+| [`ex03/`](./ex03/index.html) | Bài 03: Vịnh Hạ Long - Kỳ quan thiên nhiên thế giới | — |
+| [`ex04/`](./ex04/index.html) | Bài 04: Trang giới thiệu thành phố Đà Nẵng | — |
+| [`ex05/`](./ex05/index.html) | Bài 05: Trang giới thiệu Công ty Hoa tươi Nhân Ái | — |
+| [`ex06/`](./ex06/index.html) | Bài 06: Các món ngon Hà Nội | — |
+| [`ex07/`](./ex07/index.html) | Bài 07: Khuyến mãi dầu gội Double Rich | [`README.md`](./ex07/README.md) |
+| [`ex08/`](./ex08/index.html) | Bài 08: Cổng thông tin chuyên mục “Ai? Cái gì? Ở đâu?” | [`README.md`](./ex08/README.md) |
+| [`ex09/`](./ex09/index.html) | Bài 09: Hồ sơ cá nhân trực tuyến (CV Online) | [`README.md`](./ex09/README.md) |
+| [`ex10/`](./ex10/index.html) | Bài 10: Trang biểu mẫu liên hệ khách hàng (HTML5 Form) | [`README.md`](./ex10/README.md) |
+| [`ex11/`](./ex11/index.html) | Bài 11: Thư viện ảnh danh thắng Việt Nam | [`README.md`](./ex11/README.md) |
+| [`ex25/`](./ex25/index.html) | Bài 25: Giao diện trang web du lịch CSE.TLU Travel | [`README.md`](./ex25/README.md) |
+
 ## Cấu trúc thư mục
 
-```
+```text
 cse122-2551261020/
 ├── ex01/
 │   ├── index.html
@@ -45,10 +63,55 @@ cse122-2551261020/
 │       └── Bat.gif
 ├── ex07/
 │   ├── index.html
+│   ├── README.md
 │   ├── css/
 │   │   └── style.css
 │   └── images/
 │       └── DoubleRich.jpg
+├── ex08/
+│   ├── index.html
+│   ├── README.md
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── Am_thuc.jpg
+│       ├── comtrua.jpg
+│       ├── Nhac_dan_ca.jpg
+│       ├── nhac_thieu_nhi.jpg
+│       ├── nosmoke.jpg
+│       ├── Suc_khoe_03.jpg
+│       └── traucau.jpg
+├── ex09/
+│   ├── index.html
+│   ├── README.md
+│   └── css/
+│       └── style.css
+├── ex10/
+│   ├── index.html
+│   ├── README.md
+│   └── css/
+│       └── style.css
+├── ex11/
+│   ├── index.html
+│   ├── README.md
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── 1-vinh-ha-long.jpg
+│       ├── 2-son-doong.jpg
+│       ├── 3-thac-ban-gioc.jpg
+│       ├── 4-fansipan.jpg
+│       ├── 5-mekong.jpg
+│       └── 6-phong-nha.jpg
+├── ex25/
+│   ├── index.html
+│   ├── README.md
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── 1-vinh-ha-long.jpg
+│       ├── 3-thac-ban-gioc.jpg
+│       └── 4-fansipan.jpg
 └── README.md
 ```
 
@@ -69,7 +132,7 @@ Bạn có thể chạy dự án bằng hai cách:
 
 ### 2. Mở tĩnh trên trình duyệt (Static server)
 
-Mở terminal/đời lệnh và chạy lệnh sau ở thư mục gốc của project:
+Mở terminal/dòng lệnh và chạy lệnh sau ở thư mục gốc của project:
 
 ```bash
 python3 -m http.server 8000
@@ -89,5 +152,3 @@ Sau đó truy cập địa chỉ: `http://localhost:8000` trên trình duyệt w
 - File CSS được đặt trong thư mục `css/` tương ứng với mỗi bài
 - Ảnh nằm trong thư mục `images/` (tùy bài)
 - Sử dụng Live Server giúp tự động refresh khi thay đổi file
-
----
