@@ -45,3 +45,7 @@ figure img {
   height: 170px;
   object-fit: cover;
 }
+figcaption {
+  padding: 10px 14px;
+  font-size: 13px;
+}
