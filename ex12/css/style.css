@@ -17,3 +17,39 @@ body {
   border-radius: 10px;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
 }
+
+/* Tờ lịch */
+.to-lich {
+  padding: 16px;
+  background: #ffffff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  text-align: center;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.nam {
+  color: #c62828;
+  font-size: 14px;
+}
+
+.thang,
+.thu {
+  color: #1565c0;
+  font-size: 18px;
+}
+
+.ngay {
+  color: #c62828;
+  font-size: 52px;
+  font-weight: bold;
+}
+
+.chao {
+  margin: 16px 0;
+  color: #c62828;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 17px;
+  font-style: italic;
+  text-align: center;
+}
