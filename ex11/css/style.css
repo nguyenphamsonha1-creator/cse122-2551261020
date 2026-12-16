@@ -26,3 +26,22 @@ header p {
   color: #94a3b8;
   font-size: 14px;
 }
+id-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}.luoi-anh {
+  display: grid;
+  gr
+
+figure {
+  margin: 0; 
+  background: #1e293b;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+figure img {
+  display: block;
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+}
