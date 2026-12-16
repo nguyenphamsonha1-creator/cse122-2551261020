@@ -21,6 +21,7 @@
 | [`ex09/`](./ex09/index.html) | Bài 09: Hồ sơ cá nhân trực tuyến (CV Online) | [`README.md`](./ex09/README.md) |
 | [`ex10/`](./ex10/index.html) | Bài 10: Trang biểu mẫu liên hệ khách hàng (HTML5 Form) | [`README.md`](./ex10/README.md) |
 | [`ex11/`](./ex11/index.html) | Bài 11: Thư viện ảnh danh thắng Việt Nam | [`README.md`](./ex11/README.md) |
+| [`ex12/`](./ex12/index.html) | Bài 12: In lịch tờ theo Ngày – Tháng – Năm | [`readme.md`](./ex12/readme.md) |
 | [`ex25/`](./ex25/index.html) | Bài 25: Giao diện trang web du lịch CSE.TLU Travel | [`README.md`](./ex25/README.md) |
 
 ## Cấu trúc thư mục
@@ -103,6 +104,15 @@ cse122-2551261020/
 │       ├── 4-fansipan.jpg
 │       ├── 5-mekong.jpg
 │       └── 6-phong-nha.jpg
+├── ex12/
+│   ├── index.html
+│   ├── readme.md
+│   ├── css/
+│   │   └── style.css
+│   ├── images/
+│   │   └── background.gif
+│   └── js/
+│       └── script.js
 ├── ex25/
 │   ├── index.html
 │   ├── README.md
