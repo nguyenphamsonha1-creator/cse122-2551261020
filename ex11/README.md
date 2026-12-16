@@ -7,7 +7,7 @@ Trang web trưng bày 6 danh thắng Việt Nam bằng thẻ `<figure>` và `<fi
 ```
 ex11/
 ├── index.html
-├── readme.md
+├── README.md
 ├── css/
 │   └── style.css
 └── images/
