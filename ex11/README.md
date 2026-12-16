@@ -1,31 +1,46 @@
-# Bài 0
+# Bài 11: Thư viện ảnh danh thắng Việt Nam
 
-## 👨‍🎓 Thông tin sinh viên
-* **Họ và tên:** Nguyễn Phạm Sơn Hà
-* **Mã sinh viên (MSV):** 2551261020
+Trang web trưng bày 6 danh thắng Việt Nam bằng thẻ `<figure>` và `<figcaption>`, bố cục lưới, nền tối.
 
-## 📝 Giới thiệu bài tập
+## Cấu trúc thư mục
 
-## 📂 Cấu trúc thư mục
-Dựa trên mã nguồn hiện tại, cấu trúc thư mục của dự án được tổ chức như sau:
-
-```text
-Bai0/
-├── index.html              # Tệp mã nguồn HTML chính của trang khuyến mãi
+```
+ex11/
+├── index.html
+├── readme.md
 ├── css/
-│   └── style.css           # Tệp định dạng giao diện (CSS) cho trang web
-├── images/
-│   └──       
-└── README.md               # Tệp tài liệu hướng dẫn và thông tin dự án
+│   └── style.css
+└── images/
+    ├── 1-vinh-ha-long.jpg
+    ├── 2-son-doong.jpg
+    ├── 3-thac-ban-gioc.jpg
+    ├── 4-fansipan.jpg
+    ├── 5-mekong.jpg
+    └── 6-phong-nha.jpg
 ```
 
-## 🚀 Cách mở tệp `index.html`
-Bạn có thể xem kết quả giao diện trang web bằng một trong các cách sau:
+## Cách chạy
 
-1. **Mở trực tiếp bằng trình duyệt:**
-   * Truy cập vào thư mục chứa dự án trên máy tính.
-   * Nhấp đúp chuột vào tệp `index.html` (hoặc chuột phải chọn **Open with** -> chọn trình duyệt như Google Chrome, Microsoft Edge, Cốc Cốc...).
-2. **Mở thông qua Visual Studio Code (Khuyên dùng):**
-   * Mở thư mục dự án bằng phần mềm **VS Code**.
-   * Cài đặt tiện ích mở rộng (Extension) **Live Server**.
-   * Mở tệp `index.html`, nhấn chuột phải vào vùng soạn thảo và chọn **Open with Live Server** (hoặc nhấn nút **Go Live** ở góc dưới bên phải màn hình).
+Mở `index.html` bằng trình duyệt (hoặc dùng Live Server trong VS Code). Không cần cài đặt gì thêm.
+
+## Kỹ thuật sử dụng
+
+| Nội dung | Cách làm |
+|---|---|
+| Ảnh kèm chú thích | `<figure>` chứa `<img>` và `<figcaption>` |
+| Lưới 3 cột × 2 hàng | `display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px;` |
+| Ảnh cao đều, không méo | `width: 100%; height: 170px; object-fit: cover;` |
+| Xoá lề mặc định của figure | `margin: 0` |
+| Xoá khe hở dưới ảnh | `display: block` |
+| Căn giữa trang | `max-width: 1000px; margin: 0 auto;` |
+
+## Màu sắc
+
+- Nền trang: `#0f172a`
+- Chữ chính: `#e2e8f0`
+- Mô tả phụ: `#94a3b8`
+- Nền khung ảnh: `#1e293b`
+
+## Hiển thị trên màn hình nhỏ
+
+Từ 760px trở xuống lưới còn 2 cột, từ 480px trở xuống còn 1 cột.
