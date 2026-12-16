@@ -19,3 +19,28 @@ function inLich(date) {
   toLich.querySelector(".ngay").textContent = date.getDate();
   toLich.querySelector(".thu").textContent = thu;
 }
+
+// Lời chào theo giờ của máy tính
+function layLoiChao(gio) {
+  if (gio < 12) return "Chào buổi sáng!";
+  if (gio < 18) return "Chào buổi chiều!";
+  return "Chào buổi tối!";
+}
+
+form.addEventListener("submit", function (event) {
+  event.preventDefault(); // không tải lại trang
+  const date = taoNgay(Number(oNgay.value), Number(oThang.value), Number(oNam.value));
+  if (date === null) {
+    alert("Ngày không tồn tại, vui lòng nhập lại.");
+    return;
+  }
+  inLich(date);
+});
+
+// Khi mở trang: hiển thị lịch hôm nay và lời chào
+const homNay = new Date();
+oNgay.value = homNay.getDate();
+oThang.value = homNay.getMonth() + 1;
+oNam.value = homNay.getFullYear();
+inLich(homNay);
+document.getElementById("loi-chao").textContent = layLoiChao(homNay.getHours());
