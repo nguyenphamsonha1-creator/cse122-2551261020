@@ -1,0 +1,30 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+  background: #f0f2f5;
+}
+main { width: 100%; max-width: 700px; }
+.clock {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2%;
+  padding: 40px 24px;
+  border-radius: 20px;
+  background: #000000;
+}
+.clock img { width: 10%; max-width: 60px; height: auto; }
+.clock img[src$="haicham.gif"] { width: 5%; max-width: 30px; }
+.greeting {
+  margin: 32px 40px 0;
+  padding: 24px;
+  border-radius: 18px;
+  background: #ffffff;
+  color: #c62828;
+  font: clamp(32px, 8vw, 64px) "Times New Roman", serif;
+  text-align: center;
+}
