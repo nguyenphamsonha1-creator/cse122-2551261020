@@ -1,0 +1,24 @@
+:root {
+    --dark-green: #2E7D32;
+    --yellow: #FFEB3B;
+    --lead-text: #1b5e20;
+    --border-color: #e0e6df;
+    --page-bg: #f1f3f1;
+    --card-bg: #ffffff;
+    --text-color: #333333;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--page-bg);
+    color: var(--text-color);
+}
+
+.trang {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: var(--page-bg);
+}
