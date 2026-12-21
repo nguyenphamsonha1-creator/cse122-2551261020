@@ -57,3 +57,24 @@ label {
     font-weight: bold;
     font-size: 14px;
 }
+
+input {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    color: var(--text-primary);
+    background: var(--bg-input);
+    border: 2px solid var(--border-input);
+    border-radius: 8px;
+    outline: none;
+}
+
+input.loi {
+    border: 2px solid var(--red);
+    background: var(--bg-red);
+}
+
+input.ok {
+    border: 2px solid var(--green);
+    background: var(--bg-input);
+}
