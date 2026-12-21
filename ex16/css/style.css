@@ -52,3 +52,13 @@ header {
 header h1 {
     font-size: 1.5rem;
 }
+header p {
+    font-size: 0.9rem;
+    margin-top: 4px;
+    opacity: 0.9;
+}
+
+.khu-nhap {
+    padding: 20px 24px;
+    border-bottom: 1px solid var(--border-row);
+}
