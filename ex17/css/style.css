@@ -41,4 +41,19 @@ h1 {
     margin: 0 0 4px;
     color: var(--primary-color);
 }
+header p {
+    margin: 0 0 20px;
+    color: var(--text-secondary);
+    font-size: 14px;
+}
 
+.truong {
+    margin-bottom: 14px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    font-size: 14px;
+}
