@@ -1,0 +1,34 @@
+:root {
+    --color-bg: #ffffff;
+    --color-text: #222222;
+    --color-title: #C9A227;
+    --color-title-shadow-1: #8a6d0b;
+    --color-title-shadow-2: rgba(0, 0, 0, 0.3);
+    --color-border: #E07B00;
+    --color-keyword: #D32F2F;
+    --color-img-shadow: rgba(0, 0, 0, 0.3);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: 'Times New Roman', Times, serif
+}
+
+.page {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 24px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+.page__figure {
+    margin: 0;
+}
