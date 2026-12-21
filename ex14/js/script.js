@@ -1,38 +1,16 @@
 const kyQuan = [
-    {
-        ten: "Vịnh Hạ Long",
-        moTa: "Gần 2.000 đảo đá vôi, Di sản thiên nhiên thế giới, thuộc Quảng Ninh.",
-        anh: "images/1-vinh-ha-long.jpg",
-        alt: "Vịnh Hạ Long với bãi cát và hàng dừa"
-    },
-    {
-        ten: "Hang Sơn Đoòng",
-        moTa: "Hang động tự nhiên lớn nhất thế giới, thuộc Quảng Bình.",
-        anh: "images/2-son-doong.jpg",
-        alt: "Cửa hang Sơn Đoòng phủ cây xanh"
-    },
-    {
-        ten: "Thác Bản Giốc",
-        moTa: "Thác nước đẹp nhất Việt Nam, nằm ở Cao Bằng.",
-        anh: "images/3-thac-ban-gioc.jpg",
-        alt: "Thác Bản Giốc giữa rừng núi"
-    },
-    {
-        ten: "Fansipan",
-        moTa: "“Mái nhà Đông Dương”, cao 3.147 m, thuộc Lào Cai.",
-        anh: "images/4-fansipan.jpg",
-        alt: "Đỉnh Fansipan trong biển mây"
-    },
-    {
-        ten: "Đồng bằng sông Cửu Long",
-        moTa: "Vựa lúa, miệt vườn sông nước trù phú miền Nam.",
-        anh: "images/5-mekong.jpg",
-        alt: "Thuyền chở nông sản trên sông Cửu Long"
-    },
-    {
-        ten: "Động Phong Nha",
-        moTa: "Hệ thống hang động kỳ vĩ, Di sản thiên nhiên thế giới.",
-        anh: "images/6-phong-nha.jpg",
-        alt: "Thạch nhũ bên trong động Phong Nha"
-    }
+  { ten: "Vịnh Hạ Long", anh: "1-vinh-ha-long.jpg", moTa: "Gần 2.000 đảo đá vôi, Di sản thiên nhiên thế giới, thuộc Quảng Ninh." },
+  { ten: "Hang Sơn Đoòng", anh: "2-son-doong.jpg", moTa: "Hang động tự nhiên lớn nhất thế giới, thuộc Quảng Bình." },
+  { ten: "Thác Bản Giốc", anh: "3-thac-ban-gioc.jpg", moTa: "Thác nước đẹp nhất Việt Nam, nằm ở Cao Bằng." },
+  { ten: "Fansipan", anh: "4-fansipan.jpg", moTa: "“Mái nhà Đông Dương”, cao 3.147 m, thuộc Lào Cai." },
+  { ten: "Đồng bằng sông Cửu Long", anh: "5-mekong.jpg", moTa: "Vựa lúa, miệt vườn sông nước trù phú miền Nam." },
+  { ten: "Động Phong Nha", anh: "6-phong-nha.jpg", moTa: "Hệ thống hang động kỳ vĩ, Di sản thiên nhiên thế giới." }
 ];
+
+document.getElementById("luoi-ky-quan").innerHTML = kyQuan.map((kq, i) => `
+  <article class="the">
+    <img src="images/${kq.anh}" alt="${kq.ten}">
+    <h2>${i + 1}. ${kq.ten}</h2>
+    <p>${kq.moTa}</p>
+  </article>
+`).join("");
