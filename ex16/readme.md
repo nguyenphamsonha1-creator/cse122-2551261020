@@ -29,5 +29,3 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 - `index.html`: cấu trúc biểu mẫu nhập công việc, danh sách và phần chân trang thống kê.
 - `css/style.css`: giao diện, bố cục và trạng thái công việc.
 - `js/script.js`: xử lý thêm, đánh dấu hoàn thành, xóa và cập nhật số lượng công việc.
-
-## Tác giả và liên hệ
