@@ -25,6 +25,11 @@
 | [`ex13/`](./ex13/index.html) | Bài 13: Đồng hồ điện tử | [`readme.md`](./ex13/readme.md) |
 | [`ex14/`](./ex14/index.html) | Bài 14: 6 kỳ quan thiên nhiên | [`readme.md`](./ex14/readme.md) |
 | [`ex15/`](./ex15/index.html) | Bài 15: Máy tính bỏ túi | [`readme.md`](./ex15/readme.md) |
+| [`ex16/`](./ex16/index.html) | Bài 16: Danh sách việc cần làm | [`readme.md`](./ex16/readme.md) |
+| [`ex17/`](./ex17/index.html) | Bài 17: Đăng ký tài khoản | [`readme.md`](./ex17/readme.md) |
+| [`ex18/`](./ex18/index.html) | Bài 18: Bông điên điển – Món ngon mùa nước nổi | [`readme.md`](./ex18/readme.md) |
+| [`ex19/`](./ex19/index.html) | Bài 19: Mũi Né – Huyền bí và quyến rũ | [`readme.md`](./ex19/readme.md) |
+| [`ex20/`](./ex20/index.html) | Bài 20: Hiệu ứng ảnh CSS3 | [`readme.md`](./ex20/readme.md) |
 | [`ex25/`](./ex25/index.html) | Bài 25: Giao diện trang web du lịch CSE.TLU Travel | [`README.md`](./ex25/README.md) |
 
 ## Cấu trúc thư mục
@@ -113,7 +118,106 @@ cse122-2551261020/
 │   ├── css/
 │   │   └── style.css
 │   ├── images/
-│   │   └── background.gif
+│   │   └── Nen.gif
+│   └── js/
+│       └── script.js
+├── ex13/
+│   ├── index.html
+│   ├── readme.md
+│   ├── css/
+│   │   └── style.css
+│   ├── images/
+│   │   ├── 00.gif – 09.gif
+│   │   ├── haicham.gif
+│   │   ├── result-evening.png
+│   │   ├── result-mobile.png
+│   │   └── result-morning.png
+│   └── js/
+│       └── script.js
+├── ex14/
+│   ├── index.html
+│   ├── readme.md
+│   ├── css/
+│   │   └── style.css
+│   ├── images/
+│   │   ├── 1-vinh-ha-long.jpg
+│   │   ├── 2-son-doong.jpg
+│   │   ├── 3-thac-ban-gioc.jpg
+│   │   ├── 4-fansipan.jpg
+│   │   ├── 5-mekong.jpg
+│   │   ├── 6-phong-nha.jpg
+│   │   ├── result-desktop.png
+│   │   └── result-mobile.png
+│   └── js/
+│       └── script.js
+├── ex15/
+│   ├── index.html
+│   ├── readme.md
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── script.js
+├── ex16/
+│   ├── index.html
+│   ├── readme.md
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── script.js
+├── ex17/
+│   ├── index.html
+│   ├── readme.md
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── script.js
+├── ex18/
+│   ├── index.html
+│   ├── readme.md
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── script.js
+├── ex19/
+│   ├── index.html
+│   ├── readme.md
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── script.js
+├── ex20/
+│   ├── index.html
+│   ├── readme.md
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── script.js
+├── ex21/
+│   ├── index.html
+│   ├── readme.md
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── script.js
+├── ex22/
+│   ├── index.html
+│   ├── readme.md
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── script.js
+├── ex23/
+│   ├── index.html
+│   ├── readme.md
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── script.js
+├── ex24/
+│   ├── index.html
+│   ├── readme.md
+│   ├── css/
+│   │   └── style.css
 │   └── js/
 │       └── script.js
 ├── ex25/
@@ -125,6 +229,41 @@ cse122-2551261020/
 │       ├── 1-vinh-ha-long.jpg
 │       ├── 3-thac-ban-gioc.jpg
 │       └── 4-fansipan.jpg
+├── ex26/
+│   ├── index.html
+│   ├── readme.md
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── script.js
+├── ex27/
+│   ├── index.html
+│   ├── readme.md
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── script.js
+├── ex28/
+│   ├── index.html
+│   ├── readme.md
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── script.js
+├── ex29/
+│   ├── index.html
+│   ├── readme.md
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── script.js
+├── ex30/
+│   ├── index.html
+│   ├── readme.md
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── script.js
 └── README.md
 ```
 
@@ -163,5 +302,6 @@ Sau đó truy cập địa chỉ: `http://localhost:8000` trên trình duyệt w
 
 - Mỗi bài tập có file `index.html` là điểm nhập chính
 - File CSS được đặt trong thư mục `css/` tương ứng với mỗi bài
+- File JavaScript được đặt trong thư mục `js/` (tùy bài)
 - Ảnh nằm trong thư mục `images/` (tùy bài)
 - Sử dụng Live Server giúp tự động refresh khi thay đổi file
