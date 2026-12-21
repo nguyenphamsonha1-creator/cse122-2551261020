@@ -22,7 +22,9 @@
 | [`ex10/`](./ex10/index.html) | Bài 10: Trang biểu mẫu liên hệ khách hàng (HTML5 Form) | [`README.md`](./ex10/README.md) |
 | [`ex11/`](./ex11/index.html) | Bài 11: Thư viện ảnh danh thắng Việt Nam | [`README.md`](./ex11/README.md) |
 | [`ex12/`](./ex12/index.html) | Bài 12: In lịch tờ theo Ngày – Tháng – Năm | [`readme.md`](./ex12/readme.md) |
-| [`ex12/`](./ex13/index.html) | Bài 13:  | [`readme.md`](./ex13/readme.md) |
+| [`ex13/`](./ex13/index.html) | Bài 13: Đồng hồ điện tử | [`readme.md`](./ex13/readme.md) |
+| [`ex14/`](./ex14/index.html) | Bài 14: 6 kỳ quan thiên nhiên | [`readme.md`](./ex14/readme.md) |
+| [`ex15/`](./ex15/index.html) | Bài 15: Máy tính bỏ túi | [`readme.md`](./ex15/readme.md) |
 | [`ex25/`](./ex25/index.html) | Bài 25: Giao diện trang web du lịch CSE.TLU Travel | [`README.md`](./ex25/README.md) |
 
 ## Cấu trúc thư mục
