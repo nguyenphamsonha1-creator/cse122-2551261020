@@ -28,6 +28,7 @@ function kiemTraXacNhan(giaTri) {
     if (giaTri !== matkhau.value) return "Mật khẩu xác nhận không khớp";
     return "";
 }
+
 function hienThiKetQua(input, hamKiemTra) {
     const tb = document.getElementById("tb-" + input.id);
     const loi = hamKiemTra(input.value);
@@ -46,3 +47,26 @@ function hienThiKetQua(input, hamKiemTra) {
     tb.textContent = "✓ Hợp lệ";
     return true;
 }
+
+hoten.addEventListener("input", () => hienThiKetQua(hoten, kiemTraHoTen));
+email.addEventListener("input", () => hienThiKetQua(email, kiemTraEmail));
+matkhau.addEventListener("input", () => {
+    hienThiKetQua(matkhau, kiemTraMatKhau);
+    if (xacnhan.value !== "") hienThiKetQua(xacnhan, kiemTraXacNhan);
+});
+xacnhan.addEventListener("input", () => hienThiKetQua(xacnhan, kiemTraXacNhan));
+
+form.addEventListener("submit", (e) => {
+    e.preventDefault();
+
+    const ketQua = [
+        hienThiKetQua(hoten, kiemTraHoTen),
+        hienThiKetQua(email, kiemTraEmail),
+        hienThiKetQua(matkhau, kiemTraMatKhau),
+        hienThiKetQua(xacnhan, kiemTraXacNhan),
+    ];
+
+    if (ketQua.every((x) => x === true)) {
+        alert("Đăng ký thành công!");
+    }
+});
