@@ -29,3 +29,26 @@ body {
     color: var(--text-primary);
     min-height: 100vh;
 }
+main {
+    display: flex;
+    justify-content: center;
+    padding: 40px 16px;
+}
+
+.ung-dung {
+    width: 600px;
+    background: var(--bg-card);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 14px 34px var(--shadow);
+}
+
+header {
+    background: var(--purple);
+    color: var(--text-on-purple);
+    padding: 18px 24px;
+}
+
+header h1 {
+    font-size: 1.5rem;
+}
