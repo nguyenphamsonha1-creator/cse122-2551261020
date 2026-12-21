@@ -8,6 +8,7 @@ const form = document.getElementById("form-them");
 const oNhap = document.getElementById("o-nhap");
 const danhSach = document.getElementById("danh-sach");
 const chanTrang = document.getElementById("chan-trang");
+
 function render() {
     danhSach.innerHTML = "";
 
@@ -31,7 +32,7 @@ function render() {
         li.append(oKiem, tenViec, nutXoa);
         danhSach.appendChild(li);
     });
-    
+
     const conLai = congViec.filter(function (v) {
         return !v.done;
     }).length;
@@ -50,7 +51,6 @@ form.addEventListener("submit", function (e) {
     oNhap.focus();
     render();
 });
-
 
 danhSach.addEventListener("click", function (e) {
     const li = e.target.closest("li");
