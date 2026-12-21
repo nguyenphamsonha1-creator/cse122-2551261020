@@ -28,3 +28,21 @@ function kiemTraXacNhan(giaTri) {
     if (giaTri !== matkhau.value) return "Mật khẩu xác nhận không khớp";
     return "";
 }
+function hienThiKetQua(input, hamKiemTra) {
+    const tb = document.getElementById("tb-" + input.id);
+    const loi = hamKiemTra(input.value);
+
+    if (loi) {
+        input.classList.add("loi");
+        input.classList.remove("ok");
+        tb.className = "tb loi";
+        tb.textContent = "✗ " + loi;
+        return false;
+    }
+
+    input.classList.add("ok");
+    input.classList.remove("loi");
+    tb.className = "tb ok";
+    tb.textContent = "✓ Hợp lệ";
+    return true;
+}
