@@ -52,3 +52,24 @@ form.addEventListener("submit", function (e) {
 });
 
 
+danhSach.addEventListener("click", function (e) {
+    const li = e.target.closest("li");
+    if (!li) return;
+
+    const id = Number(li.dataset.id);
+
+    if (e.target.closest(".nut-xoa")) {
+        congViec = congViec.filter(function (v) {
+        return v.id !== id;
+        });
+    } else {
+        const viec = congViec.find(function (v) {
+        return v.id === id;
+        });
+        viec.done = !viec.done;
+    }
+
+    render();
+});
+
+render();
