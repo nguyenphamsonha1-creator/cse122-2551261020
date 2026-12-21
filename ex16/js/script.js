@@ -8,3 +8,26 @@ const form = document.getElementById("form-them");
 const oNhap = document.getElementById("o-nhap");
 const danhSach = document.getElementById("danh-sach");
 const chanTrang = document.getElementById("chan-trang");
+function render() {
+    danhSach.innerHTML = "";
+
+    congViec.forEach(function (viec) {
+        const li = document.createElement("li");
+        li.dataset.id = viec.id;
+        if (viec.done) li.classList.add("done");
+
+        const oKiem = document.createElement("span");
+        oKiem.className = "o-kiem";
+
+        const tenViec = document.createElement("span");
+        tenViec.className = "ten-viec";
+        tenViec.textContent = viec.ten;
+
+        const nutXoa = document.createElement("button");
+        nutXoa.className = "nut-xoa";
+        nutXoa.type = "button";
+        nutXoa.textContent = "Xoá";
+
+        li.append(oKiem, tenViec, nutXoa);
+        danhSach.appendChild(li);
+    });
