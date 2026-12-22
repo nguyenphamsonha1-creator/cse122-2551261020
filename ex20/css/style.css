@@ -19,7 +19,8 @@
 
     color-scheme: light;
 }
-, *::before, *::after { box-sizing: border-box; }
+
+*, *::before, *::after { box-sizing: border-box; }
 
 body {
     margin: 0;
@@ -33,6 +34,7 @@ body {
     background: var(--color-bg);
     color: var(--color-text);
 }
+
 main { width: 100%; max-width: 720px; }
 
 .dau-trang { text-align: center; }
