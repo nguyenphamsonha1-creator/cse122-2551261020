@@ -93,3 +93,20 @@ main { width: 100%; max-width: 720px; }
     transform: none;
     transition: filter .5s ease, transform .5s ease;
 }
+
+.anh[data-effect="gray"]        { --fx-gray: 1; }
+.anh[data-effect="xray"]        { --fx-gray: 1; --fx-invert: 1; }
+.anh[data-effect="invert"]      { --fx-invert: 1; }
+.anh[data-effect="fliph"]       { transform: scaleX(-1); }
+.anh[data-effect="flipv"]       { transform: scaleY(-1); }
+.anh[data-effect="glow"]        { --fx-shadow-1: 0 0 8px var(--color-glow);
+                                  --fx-shadow-2: 0 0 20px var(--color-glow); }
+.anh[data-effect="shadow"]      { --fx-shadow-1: 4px 4px 4px var(--color-shadow); }
+.anh[data-effect="bold-shadow"] { --fx-shadow-1: 3px 3px 0 var(--color-shadow);
+                                  --fx-shadow-2: 6px 6px 0 var(--color-shadow); }
+.anh[data-effect="dropshadow"]  { --fx-shadow-1: 0 10px 12px var(--color-shadow); }
+.anh[data-effect="blur"]        { --fx-blur: 3px; }
+.anh[data-effect="wave"]        { filter: url(#song); }
+.anh[data-effect="mask"]        { -webkit-mask-image: radial-gradient(circle, #000 50%, transparent 75%);
+                                  mask-image: radial-gradient(circle, #000 50%, transparent 75%); }
+.anh[data-effect="alpha"]       { --fx-alpha: .4; }
