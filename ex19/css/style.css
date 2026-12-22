@@ -58,3 +58,11 @@ body {
     line-height: 1.8;
     text-align: justify;
 }
+.box p:last-child {
+    margin-bottom: 0;
+}
+
+.keyword {
+    color: var(--color-keyword);
+    font-weight: bold;
+}
