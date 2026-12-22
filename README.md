@@ -191,8 +191,6 @@ cse122-2551261020/
 │   ├── readme.md
 │   ├── css/
 │   │   └── style.css
-│   └── js/
-│       └── script.js
 |   |── images/
 │   │   └── page_illustration.jpg
 ├── ex21/
@@ -200,8 +198,6 @@ cse122-2551261020/
 │   ├── readme.md
 │   ├── css/
 │   │   └── style.css
-│   └── js/
-│       └── script.js
 |   |── images/
 │   │   └── page_illustration.jpg
 ├── ex22/
