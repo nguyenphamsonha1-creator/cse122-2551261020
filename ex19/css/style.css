@@ -38,3 +38,12 @@ body {
     border-radius: 8px;
     box-shadow: 0 6px 16px var(--color-img-shadow);
 }
+
+.title {
+    margin: 0 0 16px;
+    font-size: 28px;
+    color: var(--color-title);
+    text-shadow:
+        2px 2px 0 var(--color-title-shadow-1),
+        4px 4px 6px var(--color-title-shadow-2);
+}
