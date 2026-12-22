@@ -176,15 +176,16 @@ cse122-2551261020/
 │   ├── readme.md
 │   ├── css/
 │   │   └── style.css
-│   └── js/
-│       └── script.js
+│   |── images/
+│   │   └── page_illustration.jpg
+│   │   └── Diendien.jpg
 ├── ex19/
 │   ├── index.html
 │   ├── readme.md
 │   ├── css/
 │   │   └── style.css
-│   └── js/
-│       └── script.js
+|   |── images/
+│   │   └── page_illustration.jpg
 ├── ex20/
 │   ├── index.html
 │   ├── readme.md
@@ -192,6 +193,8 @@ cse122-2551261020/
 │   │   └── style.css
 │   └── js/
 │       └── script.js
+|   |── images/
+│   │   └── page_illustration.jpg
 ├── ex21/
 │   ├── index.html
 │   ├── readme.md
@@ -199,6 +202,8 @@ cse122-2551261020/
 │   │   └── style.css
 │   └── js/
 │       └── script.js
+|   |── images/
+│   │   └── page_illustration.jpg
 ├── ex22/
 │   ├── index.html
 │   ├── readme.md
@@ -206,6 +211,8 @@ cse122-2551261020/
 │   │   └── style.css
 │   └── js/
 │       └── script.js
+|   |── images/
+│   │   └── page_illustration.jpg
 ├── ex23/
 │   ├── index.html
 │   ├── readme.md
@@ -213,6 +220,8 @@ cse122-2551261020/
 │   │   └── style.css
 │   └── js/
 │       └── script.js
+|   |── images/
+│   │   └── page_illustration.jpg
 ├── ex24/
 │   ├── index.html
 │   ├── readme.md
@@ -220,6 +229,8 @@ cse122-2551261020/
 │   │   └── style.css
 │   └── js/
 │       └── script.js
+|   |── images/
+│   │   └── page_illustration.jpg
 ├── ex25/
 │   ├── index.html
 │   ├── README.md
@@ -236,6 +247,8 @@ cse122-2551261020/
 │   │   └── style.css
 │   └── js/
 │       └── script.js
+|   |── images/
+│   │   └── page_illustration.jpg
 ├── ex27/
 │   ├── index.html
 │   ├── readme.md
@@ -243,6 +256,8 @@ cse122-2551261020/
 │   │   └── style.css
 │   └── js/
 │       └── script.js
+|   |── images/
+│   │   └── page_illustration.jpg
 ├── ex28/
 │   ├── index.html
 │   ├── readme.md
@@ -250,6 +265,8 @@ cse122-2551261020/
 │   │   └── style.css
 │   └── js/
 │       └── script.js
+|   |── images/
+│   │   └── page_illustration.jpg
 ├── ex29/
 │   ├── index.html
 │   ├── readme.md
@@ -257,6 +274,8 @@ cse122-2551261020/
 │   │   └── style.css
 │   └── js/
 │       └── script.js
+|   |── images/
+│   │   └── page_illustration.jpg
 ├── ex30/
 │   ├── index.html
 │   ├── readme.md
@@ -264,6 +283,8 @@ cse122-2551261020/
 │   │   └── style.css
 │   └── js/
 │       └── script.js
+|   |── images/
+│   │   └── page_illustration.jpg
 └── README.md
 ```
 
