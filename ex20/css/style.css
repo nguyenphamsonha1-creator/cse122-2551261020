@@ -33,3 +33,16 @@ body {
     background: var(--color-bg);
     color: var(--color-text);
 }
+main { width: 100%; max-width: 720px; }
+
+.dau-trang { text-align: center; }
+.dau-trang h1 { margin: 0 0 .25rem; font-size: 1.5rem; }
+.dau-trang p  { margin: 0; opacity: .7; }
+
+.sr-only {
+    position: absolute;
+    width: 1px; height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
