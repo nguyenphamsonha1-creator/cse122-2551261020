@@ -48,6 +48,7 @@ main { width: 100%; max-width: 720px; }
     clip: rect(0 0 0 0);
     white-space: nowrap;
 }
+
 .khung-anh {
     max-width: 420px;
     margin: 0 auto;
@@ -56,3 +57,39 @@ main { width: 100%; max-width: 720px; }
     border-radius: 12px;
 }
 .khung-anh figure { margin: 0; }
+
+.chu-nghe-thuat {
+    margin-top: .5rem;
+    text-align: center;
+    font-size: 1.9rem;
+    font-style: italic;
+    font-weight: 600;
+    background: linear-gradient(90deg, var(--color-gold-dark), var(--color-gold-light), var(--color-gold));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+}
+
+.anh {
+    display: block;
+    max-width: 100%;
+    height: auto;
+
+    --fx-gray: 0;
+    --fx-invert: 0;
+    --fx-blur: 0px;
+    --fx-alpha: 1;
+    --fx-shadow-1: 0 0 0 transparent;
+    --fx-shadow-2: 0 0 0 transparent;
+
+    filter:
+        grayscale(var(--fx-gray))
+        invert(var(--fx-invert))
+        blur(var(--fx-blur))
+        opacity(var(--fx-alpha))
+        drop-shadow(var(--fx-shadow-1))
+        drop-shadow(var(--fx-shadow-2));
+    transform: none;
+    transition: filter .5s ease, transform .5s ease;
+}
