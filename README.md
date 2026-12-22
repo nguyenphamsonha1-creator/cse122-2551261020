@@ -195,6 +195,8 @@ cse122-2551261020/
 |   |── images/
 │   │   └── page_illustration.jpg
 │   │   └── hoahong.gif
+│   └── js/
+│       └── script.js
 ├── ex21/
 │   ├── index.html
 │   ├── readme.md
