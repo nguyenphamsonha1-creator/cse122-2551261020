@@ -46,3 +46,15 @@ h1 span {
     align-items: start;
     margin-bottom: 32px;
 }
+.cot-bai p + p {
+    margin-top: 16px;
+}
+
+.cot-bai p:first-of-type::first-letter {
+    float: left;
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 1;
+    padding-right: 8px;
+    color: var(--color-primary);
+}
