@@ -1,0 +1,21 @@
+:root {
+    --color-bg: #f3f5f7;
+    --color-text: #1c2226;
+    --color-btn-bg: #ffffff;
+    --color-btn-border: #c9d1d9;
+    --color-btn-text: #1c2226;
+    --color-btn-hover: #e8edf1;
+
+    --color-frame: #1c2226;
+    --color-accent: #0d6efd;
+    --color-accent-text: #ffffff;
+
+    --color-gold-light: #f5e19a;
+    --color-gold: #d4af37;
+    --color-gold-dark: #a67c00;
+
+    --color-glow: #ffd45e;
+    --color-shadow: #7fa6c9;
+
+    color-scheme: light;
+}
