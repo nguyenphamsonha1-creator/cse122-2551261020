@@ -40,3 +40,32 @@ body {
 .page-header p {
     color: var(--color-text-muted);
 }
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--gap);
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.o-anh {
+    position: relative;
+    overflow: hidden;
+    border-radius: var(--radius);
+    background: var(--color-surface);
+    box-shadow: 0 4px 14px var(--color-shadow);
+}
+
+.o-anh img {
+    display: block;
+    width: 100%;
+    height: var(--img-height);
+    object-fit: cover;
+    transition: transform var(--transition);
+}
+
+.o-anh:hover img,
+.o-anh:focus-within img {
+    transform: scale(1.12);
+}
