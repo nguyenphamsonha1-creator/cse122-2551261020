@@ -19,6 +19,7 @@ body.toi {
     padding: 0;
     box-sizing: border-box;
 }
+
 body {
     font-family: "Segoe UI", Arial, sans-serif;
     background: var(--bg);
@@ -50,6 +51,7 @@ body {
     cursor: pointer;
     transition: background 0.4s ease;
 }
+
 .cong-gat .cham {
     position: absolute;
     top: 4px;
@@ -59,6 +61,10 @@ body {
     border-radius: 50%;
     background: #ffffff;
     transition: transform 0.4s ease;
+}
+
+body.toi .cong-gat {
+    background: var(--accent);
 }
 body.toi .cong-gat .cham {
     transform: translateX(32px);
@@ -80,6 +86,47 @@ body.toi .cong-gat .cham {
     transition: background 0.4s ease, border-color 0.4s ease;
 }
 
-body.toi .cong-gat {
-    background: var(--accent);
+.the h2 {
+    font-size: 18px;
+    color: var(--accent);
+    margin-bottom: 8px;
+}
+
+.the p {
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+code {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-family: Consolas, monospace;
+    transition: background 0.4s ease, border-color 0.4s ease;
+}
+
+.chan-trang {
+    max-width: 900px;
+    margin: 24px auto 0;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 16px;
+    }
+    .thanh-dau h1 {
+        font-size: 20px;
+    }
+    .the {
+        padding: 16px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+    }
 }
