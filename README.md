@@ -30,7 +30,8 @@
 | [`ex18/`](./ex18/index.html) | Bài 18: Bông điên điển – Món ngon mùa nước nổi | [`readme.md`](./ex18/readme.md) |
 | [`ex19/`](./ex19/index.html) | Bài 19: Mũi Né – Huyền bí và quyến rũ | [`readme.md`](./ex19/readme.md) |
 | [`ex20/`](./ex20/index.html) | Bài 20: Hiệu ứng ảnh CSS3 | [`readme.md`](./ex20/readme.md) |
-| [`ex20/`](./ex21/index.html) | Bài 21: Hệ thống bài tập Lập trình Web | [`readme.md`](./ex21/readme.md) |
+| [`ex21/`](./ex21/index.html) | Bài 21: Hệ thống bài tập Lập trình Web | [`readme.md`](./ex21/readme.md) |
+| [`ex22/`](./ex22/index.html) | Bài 22: Chế độ Tối / Sáng (Dark / Light Theme) | [`readme.md`](./ex22/readme.md) |
 | [`ex25/`](./ex25/index.html) | Bài 25: Giao diện trang web du lịch CSE.TLU Travel | [`README.md`](./ex25/README.md) |
 
 ## Cấu trúc thư mục
