@@ -31,3 +31,12 @@ body {
     text-align: center;
     margin-bottom: 24px;
 }
+
+.page-header h1 {
+    font-size: 1.75rem;
+    margin-bottom: 6px;
+}
+
+.page-header p {
+    color: var(--color-text-muted);
+}
