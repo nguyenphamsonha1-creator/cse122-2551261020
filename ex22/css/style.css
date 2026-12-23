@@ -19,3 +19,34 @@ body.toi {
     padding: 0;
     box-sizing: border-box;
 }
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    padding: 24px;
+    transition: background 0.4s ease, color 0.4s ease;
+}
+
+.thanh-dau {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 900px;
+    margin: 0 auto 24px;
+}
+
+.thanh-dau h1 {
+    font-size: 28px;
+}
+
+.cong-gat {
+    position: relative;
+    width: 64px;
+    height: 32px;
+    border: none;
+    border-radius: 999px;
+    background: var(--border);
+    cursor: pointer;
+    transition: background 0.4s ease;
+}
