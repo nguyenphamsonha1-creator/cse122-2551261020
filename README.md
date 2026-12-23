@@ -33,6 +33,7 @@
 | [`ex21/`](./ex21/index.html) | Bài 21: Hệ thống bài tập Lập trình Web | [`readme.md`](./ex21/readme.md) |
 | [`ex22/`](./ex22/index.html) | Bài 22: Chế độ Tối / Sáng (Dark / Light Theme) | [`readme.md`](./ex22/readme.md) |
 | [`ex23/`](./ex23/index.html) | Bài 23: Thư viện ảnh — Hiệu ứng Hover | [`readme.md`](./ex23/readme.md) |
+| [`ex24/`](./ex24/index.html) | Bài 24: Bảng giá khoá học | [`readme.md`](./ex24/readme.md) |
 | [`ex25/`](./ex25/index.html) | Bài 25: Giao diện trang web du lịch CSE.TLU Travel | [`README.md`](./ex25/README.md) |
 
 ## Cấu trúc thư mục
@@ -238,8 +239,6 @@ cse122-2551261020/
 │   ├── readme.md
 │   ├── css/
 │   │   └── style.css
-│   └── js/
-│       └── script.js
 |   |── images/
 │   │   └── page_illustration.jpg
 ├── ex25/
