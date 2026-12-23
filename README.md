@@ -32,6 +32,7 @@
 | [`ex20/`](./ex20/index.html) | Bài 20: Hiệu ứng ảnh CSS3 | [`readme.md`](./ex20/readme.md) |
 | [`ex21/`](./ex21/index.html) | Bài 21: Hệ thống bài tập Lập trình Web | [`readme.md`](./ex21/readme.md) |
 | [`ex22/`](./ex22/index.html) | Bài 22: Chế độ Tối / Sáng (Dark / Light Theme) | [`readme.md`](./ex22/readme.md) |
+| [`ex23/`](./ex23/index.html) | Bài 23: Thư viện ảnh — Hiệu ứng Hover | [`readme.md`](./ex23/readme.md) |
 | [`ex25/`](./ex25/index.html) | Bài 25: Giao diện trang web du lịch CSE.TLU Travel | [`README.md`](./ex25/README.md) |
 
 ## Cấu trúc thư mục
@@ -224,10 +225,14 @@ cse122-2551261020/
 │   ├── readme.md
 │   ├── css/
 │   │   └── style.css
-│   └── js/
-│       └── script.js
 |   |── images/
 │   │   └── page_illustration.jpg
+│   │   └── 1-vinh-ha-long.jpg
+│   │   └── 2-son-doong.jpg
+│   │   └── 3-thac-ban-gioc.jpg
+│   │   └── 4-fansipan.jpg
+│   │   └── 5-mekong.jpg
+│   │   └── 6-phong-nha.jpg
 ├── ex24/
 │   ├── index.html
 │   ├── readme.md
