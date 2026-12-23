@@ -25,16 +25,22 @@ body {
     min-height: 100vh;
 }
 
-.page-header {
+.pricing {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.pricing-header {
     text-align: center;
-    margin-bottom: 24px;
+    margin-bottom: 40px;
 }
 
-.page-header h1 {
-    font-size: 1.75rem;
-    margin-bottom: 6px;
+.pricing-header h1 {
+    font-size: 1.9rem;
 }
 
-.page-header p {
+.pricing-header p {
     color: var(--color-text-muted);
+    margin-top: 6px;
 }
