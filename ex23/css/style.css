@@ -1,0 +1,33 @@
+:root {
+    --color-bg: #f5f7fb;
+    --color-surface: #ffffff;
+    --color-text: #1e293b;
+    --color-text-muted: #64748b;
+    --color-caption: #ffffff;
+    --color-overlay-start: rgba(0, 0, 0, 0);
+    --color-overlay-end: rgba(0, 0, 0, 0.75);
+    --color-shadow: rgba(15, 23, 42, 0.15);
+
+    --radius: 12px;
+    --gap: 16px;
+    --img-height: 180px;
+    --transition: 0.4s ease;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", system-ui, sans-serif;
+    background: var(--color-bg);
+    color: var(--color-text);
+    padding: 24px;
+}
+
+.page-header {
+    text-align: center;
+    margin-bottom: 24px;
+}
