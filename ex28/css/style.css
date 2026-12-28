@@ -41,4 +41,5 @@ figcaption h5 { margin-bottom: 0.25rem; }
 
 @media (max-width: 576px) {
     h1 { font-size: 1.75rem; }
+    .carousel-item > figcaption { font-size: 0.8rem; }
 }
