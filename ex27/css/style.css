@@ -61,5 +61,7 @@ body.bg-1 {
     :root {
         --page-bg: #121417;
         --surface: #1d2025;
+        --text-main: #e9ecef;
+        --text-muted: #adb5bd;
     }
 }
