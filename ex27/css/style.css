@@ -34,6 +34,7 @@ body.bg-1 {
     height: 175px;
     object-fit: cover;
 }
+
 .card-text.fg-3 { color: var(--text-muted); }
 
 .card .btn-solid {
@@ -44,4 +45,9 @@ body.bg-1 {
 .card .btn-solid:hover {
     background-color: var(--accent-red-hover);
     border-color: var(--accent-red-hover);
+}
+
+.accordion-item[open] > .accordion-header {
+    background-color: var(--accent-blue-soft);
+    color: var(--accent-blue);
 }
