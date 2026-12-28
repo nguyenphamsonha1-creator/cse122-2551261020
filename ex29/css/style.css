@@ -45,3 +45,4 @@ body {
 .table-hover > tbody > tr:hover > * { background-color: var(--hover); }
 
 .badge.theme-primary { background-color: var(--primary); color: var(--on-accent); }
+.badge.theme-success { background-color: var(--success); color: var(--on-accent); }
