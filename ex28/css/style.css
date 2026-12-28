@@ -43,3 +43,10 @@ figcaption h5 { margin-bottom: 0.25rem; }
     h1 { font-size: 1.75rem; }
     .carousel-item > figcaption { font-size: 0.8rem; }
 }
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --page-bg: #121417;
+        --surface: #1d2025;
+    }
+}
