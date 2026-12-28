@@ -35,6 +35,10 @@
 | [`ex23/`](./ex23/index.html) | Bài 23: Thư viện ảnh — Hiệu ứng Hover | [`readme.md`](./ex23/readme.md) |
 | [`ex24/`](./ex24/index.html) | Bài 24: Bảng giá khoá học | [`readme.md`](./ex24/readme.md) |
 | [`ex25/`](./ex25/index.html) | Bài 25: Giao diện trang web du lịch CSE.TLU Travel | [`README.md`](./ex25/README.md) |
+| [`ex27/`](./ex27/index.html) | Bài 27: Danh lam thắng cảnh | [`README.md`](./ex27/README.md) |
+| [`ex28/`](./ex28/index.html) | Bài 28: Khám phá điểm đến | [`README.md`](./ex28/README.md) |
+| [`ex29/`](./ex29/index.html) | Bài 29: Bảng kết quả học tập | [`README.md`](./ex29/README.md) |
+| [`ex30/`](./ex30/index.html) | Bài 30: CSE.TLU Admin | [`README.md`](./ex30/README.md) |
 
 ## Cấu trúc thư mục
 
@@ -260,41 +264,47 @@ cse122-2551261020/
 |   |── images/
 │   │   └── page_illustration.jpg
 ├── ex27/
+│   ├── .gitignore
 │   ├── index.html
-│   ├── readme.md
+│   ├── README.md
 │   ├── css/
 │   │   └── style.css
-│   └── js/
-│       └── script.js
-|   |── images/
-│   │   └── page_illustration.jpg
+│   ├── js/
+│   │   └── script.js
+│   └── images/
+│       ├── 2-son-doong.jpg
+│       ├── 5-mekong.jpg
+│       ├── 6-phong-nha.jpg
+│       └── page_illustration.jpg
 ├── ex28/
+│   ├── .gitignore
 │   ├── index.html
-│   ├── readme.md
+│   ├── README.md
 │   ├── css/
 │   │   └── style.css
-│   └── js/
-│       └── script.js
-|   |── images/
-│   │   └── page_illustration.jpg
+│   └── images/
+│       ├── 1-vinh-ha-long.jpg
+│       ├── 2-son-doong.jpg
+│       ├── 3-thac-ban-gioc.jpg
+│       └── page_illustration.jpg
 ├── ex29/
+│   ├── .gitignore
 │   ├── index.html
-│   ├── readme.md
+│   ├── README.md
 │   ├── css/
 │   │   └── style.css
-│   └── js/
-│       └── script.js
-|   |── images/
-│   │   └── page_illustration.jpg
+│   ├── js/
+│   │   └── script.js
+│   └── images/
+│       └── page_illustration.jpg
 ├── ex30/
+│   ├── .gitignore
 │   ├── index.html
-│   ├── readme.md
+│   ├── README.md
 │   ├── css/
 │   │   └── style.css
-│   └── js/
-│       └── script.js
-|   |── images/
-│   │   └── page_illustration.jpg
+│   └── images/
+│       └── page_illustration.jpg
 └── README.md
 ```
 
