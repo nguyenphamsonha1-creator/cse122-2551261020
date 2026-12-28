@@ -39,3 +39,5 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
   ```bash
   python -m http.server 5500
   ```
+- **Mở trực tiếp:** Mở `index.html` bằng trình duyệt để xem trang.
+
