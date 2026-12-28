@@ -56,3 +56,10 @@ body.bg-1 {
     .page-title { font-size: 1.5rem; }
     .card-img-top { height: 160px; }
 }
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --page-bg: #121417;
+        --surface: #1d2025;
+    }
+}
