@@ -29,3 +29,7 @@ body {
 
 .card, .list-group-item { background-color: var(--card-bg); color: var(--text-color); }
 .card-header.bg-white { background-color: var(--card-bg); font-size: 1rem; }
+
+.progress { --bs-progress-height: 6px; }
+
+.fg-primary { color: var(--blue); }
