@@ -4,3 +4,7 @@
 * **Họ và tên:** Nguyễn Phạm Sơn Hà
 * **Mã sinh viên (MSV):** 2551261020
 
+## Mô tả
+
+Trang hiển thị bảng kết quả học tập của sinh viên với bảng đáp ứng (Responsive Table) và nhãn trạng thái (Badge) bằng Bootstrap.
+
