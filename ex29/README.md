@@ -19,3 +19,10 @@ Trang hiển thị bảng kết quả học tập của sinh viên với bảng 
 - **Bootstrap Badge**: Hiển thị học kỳ và trạng thái đạt/thi lại bằng `.badge`, `.theme-primary`, `.theme-success`, `.theme-warning`.
 - **Bootstrap Card**: Bọc bảng trong `.card.shadow-sm`.
 
+## Cài đặt
+
+Không cần cài đặt thư viện hay công cụ build. Để chạy trang và tự động tải lại khi chỉnh sửa:
+
+1. Mở thư mục bài tập bằng Visual Studio Code.
+2. Cài đặt extension **Live Server** (tác giả: *Ritwick Dey*) từ mục Extensions (`Ctrl + Shift + X`).
+
