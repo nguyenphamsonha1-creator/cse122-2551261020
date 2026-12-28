@@ -19,3 +19,10 @@ Trang trưng bày các danh lam thắng cảnh nổi bật dạng thẻ (Card) k
 - **Bootstrap Card**: Trình bày từng địa danh trong `.card` (`.h-100`, `.shadow-sm`, `.card-img-top`, `.card-body`).
 - **Bootstrap Dialog**: Mở hộp thoại chi tiết qua `data-bs-toggle="dialog"`, `data-bs-target="#md"` và các thuộc tính `data-title`, `data-info`.
 
+## Cài đặt
+
+Không cần cài đặt thư viện hay công cụ build. Để chạy trang và tự động tải lại khi chỉnh sửa:
+
+1. Mở thư mục bài tập bằng Visual Studio Code.
+2. Cài đặt extension **Live Server** (tác giả: *Ritwick Dey*) từ mục Extensions (`Ctrl + Shift + X`).
+
