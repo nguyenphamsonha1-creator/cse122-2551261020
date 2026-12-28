@@ -42,3 +42,4 @@ body {
 .progress-bar.theme-warning, .badge.theme-warning { background-color: var(--yellow); }
 .progress-bar.theme-danger  { background-color: var(--red); }
 .badge.theme-info { background-color: var(--cyan); }
+.badge.theme-info, .badge.theme-warning { color: var(--black); }
