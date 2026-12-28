@@ -38,3 +38,7 @@ figcaption h5 { margin-bottom: 0.25rem; }
     background: var(--accent);
     color: var(--on-accent);
 }
+
+@media (max-width: 576px) {
+    h1 { font-size: 1.75rem; }
+}
