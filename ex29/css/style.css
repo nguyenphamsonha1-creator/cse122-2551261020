@@ -58,3 +58,8 @@ body {
     border-color: var(--primary);
     color: var(--on-accent);
 }
+.page-item.disabled .page-link {
+    background-color: var(--stripe);
+    color: var(--text);
+    opacity: 0.6;
+}
