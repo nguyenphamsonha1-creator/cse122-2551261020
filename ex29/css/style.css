@@ -25,3 +25,5 @@ body {
     color: var(--text);
     border-color: var(--border);
 }
+
+.card h1 { color: var(--text); }
