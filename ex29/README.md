@@ -41,3 +41,8 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
   ```
 - **Mở trực tiếp:** Mở `index.html` bằng trình duyệt để xem trang.
 
+## Tệp chính
+
+- `index.html`: Cấu trúc trang bảng kết quả học tập sinh viên.
+- `css/style.css`: Tùy chỉnh giao diện bổ sung cho Bootstrap.
+- `js/script.js`: Xử lý tương tác cho bảng kết quả học tập.
