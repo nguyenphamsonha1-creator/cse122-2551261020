@@ -38,3 +38,4 @@ body {
 .fg-danger  { color: var(--red); }
 
 .progress-bar.theme-primary, .badge.theme-primary { background-color: var(--blue); }
+.progress-bar.theme-success, .badge.theme-success { background-color: var(--green); }
