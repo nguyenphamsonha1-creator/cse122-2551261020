@@ -47,3 +47,6 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 - `css/style.css`: Tùy chỉnh giao diện bổ sung cho Bootstrap.
 - `js/script.js`: Xử lý truyền dữ liệu vào hộp thoại khi nhấn xem chi tiết.
 
+## Nguồn ảnh
+
+- `sondoong`: https://img.tripi.vn/cdn-cgi/image/width=700,height=700/https://gcs.tripi.vn/public-tripi/tripi-feed/img/482754gfB/anh-mo-ta.png
