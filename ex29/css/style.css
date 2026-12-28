@@ -47,3 +47,9 @@ body {
 .badge.theme-primary { background-color: var(--primary); color: var(--on-accent); }
 .badge.theme-success { background-color: var(--success); color: var(--on-accent); }
 .badge.theme-warning { background-color: var(--warning); color: var(--on-warning); }
+
+.page-link {
+    background-color: var(--surface);
+    color: var(--primary);
+    border-color: var(--border);
+}
