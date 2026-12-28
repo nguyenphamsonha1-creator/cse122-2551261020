@@ -33,3 +33,4 @@ body {
 .progress { --bs-progress-height: 6px; }
 
 .fg-primary { color: var(--blue); }
+.fg-success { color: var(--green); }
