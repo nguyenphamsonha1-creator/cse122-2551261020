@@ -65,5 +65,7 @@ body.bg-1 {
         --text-muted: #adb5bd;
         --border-color: #373b42;
         --accent-red: #ff6b7f;
+        --accent-red-hover: #ff8a9a;
+        --accent-blue: #8ccaff;
     }
 }
