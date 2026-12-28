@@ -55,3 +55,4 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 
 - `vinhhalong`: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYnvA3eSYdEnDgGXoeykNg8FM56gjIzlbZxoj-j9RfyKFWYXVvplhXrgrN&s=10
 - `sondoong`: https://img.tripi.vn/cdn-cgi/image/width=700,height=700/https://gcs.tripi.vn/public-tripi/tripi-feed/img/482754gfB/anh-mo-ta.png
+- `thac`: https://booking.pystravel.vn/uploads/posts/avatar/1691666247.jpg
