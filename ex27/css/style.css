@@ -54,4 +54,5 @@ body.bg-1 {
 
 @media (max-width: 575.98px) {
     .page-title { font-size: 1.5rem; }
+    .card-img-top { height: 160px; }
 }
