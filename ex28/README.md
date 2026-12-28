@@ -19,3 +19,10 @@ Trang trình chiếu hình ảnh các điểm đến du lịch (Carousel) kèm c
 - **Định vị & Lớp phủ**: Kết hợp `.position-relative`, `.position-absolute`, `.bottom-0`, `.start-50`, `.translate-middle-x` và `.bg-black.bg-opacity-50` cho chú thích nổi.
 - **Tối ưu ảnh**: Sử dụng `fetchpriority="high"` cho ảnh đầu và `loading="lazy"` cho các ảnh tiếp theo.
 
+## Cài đặt
+
+Không cần cài đặt thư viện hay công cụ build. Để chạy trang và tự động tải lại khi chỉnh sửa:
+
+1. Mở thư mục bài tập bằng Visual Studio Code.
+2. Cài đặt extension **Live Server** (tác giả: *Ritwick Dey*) từ mục Extensions (`Ctrl + Shift + X`).
+
