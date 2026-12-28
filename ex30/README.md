@@ -41,3 +41,7 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
   ```
 - **Mở trực tiếp:** Mở `index.html` bằng trình duyệt để xem trang.
 
+## Tệp chính
+
+- `index.html`: Cấu trúc trang bảng điều khiển quản trị CSE.TLU Admin.
+- `css/style.css`: Tùy chỉnh bố cục Sidebar và giao diện trang quản trị.
