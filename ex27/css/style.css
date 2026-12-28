@@ -67,5 +67,7 @@ body.bg-1 {
         --accent-red: #ff6b7f;
         --accent-red-hover: #ff8a9a;
         --accent-blue: #8ccaff;
+        --accent-blue-soft: #12354f;
+        --button-text: #1a0b0e;
     }
 }
