@@ -34,3 +34,4 @@ body {
 
 .fg-primary { color: var(--blue); }
 .fg-success { color: var(--green); }
+.fg-warning { color: var(--yellow); }
