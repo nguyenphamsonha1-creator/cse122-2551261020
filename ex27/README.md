@@ -51,3 +51,4 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 
 - `sondoong`: https://img.tripi.vn/cdn-cgi/image/width=700,height=700/https://gcs.tripi.vn/public-tripi/tripi-feed/img/482754gfB/anh-mo-ta.png
 - `fansipan`: https://media-cdn-v2.laodong.vn/storage/newsportal/2020/1/9/777607/Dinh-Fansipan---Anh-.jpg
+- `phong nha`: https://bangghim.com/images/1395136129.jpg
