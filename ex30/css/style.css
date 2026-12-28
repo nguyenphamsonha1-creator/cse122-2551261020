@@ -36,3 +36,5 @@ body {
 .fg-success { color: var(--green); }
 .fg-warning { color: var(--yellow); }
 .fg-danger  { color: var(--red); }
+
+.progress-bar.theme-primary, .badge.theme-primary { background-color: var(--blue); }
