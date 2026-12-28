@@ -51,3 +51,6 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 - `index.html`: Cấu trúc trang trình chiếu điểm đến du lịch.
 - `css/style.css`: Tùy chỉnh kích thước ảnh và giao diện Carousel.
 
+## Nguồn ảnh
+
+- `vinhhalong`: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYnvA3eSYdEnDgGXoeykNg8FM56gjIzlbZxoj-j9RfyKFWYXVvplhXrgrN&s=10
