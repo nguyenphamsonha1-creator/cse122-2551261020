@@ -14,3 +14,18 @@ body.bg-1 {
     background-color: var(--page-bg);
     color: var(--text);
 }
+
+.container.page { max-width: 900px; }
+h1.fg-primary { color: var(--primary); }
+#trinh { --bs-carousel-indicator-bg: var(--indicator); }
+
+.slide-img {
+    height: 360px;
+    object-fit: cover;
+}
+
+.carousel-item > figcaption {
+    max-width: calc(100% - 2rem);
+}
+
+figcaption h5 { margin-bottom: 0.25rem; }
