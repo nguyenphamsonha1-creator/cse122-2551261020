@@ -29,3 +29,13 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 ## Cách sử dụng
 
 - **Chạy bằng Live Server (khuyên dùng):** Mở `index.html`, nhấn **Go Live** ở góc dưới bên phải VS Code hoặc chuột phải vào file và chọn **Open with Live Server**.
+- **Chạy nhanh bằng dòng lệnh:**
+  ```bash
+  cd ex28
+  npx live-server
+  ```
+  *(Nếu dùng PowerShell trên Windows bị chặn script, chạy `npx.cmd live-server` hoặc dùng Git Bash / Command Prompt).*
+  Hoặc dùng Python:
+  ```bash
+  python -m http.server 5500
+  ```
