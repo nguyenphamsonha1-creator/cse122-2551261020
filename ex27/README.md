@@ -41,3 +41,9 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
   ```
 - **Mở trực tiếp:** Mở `index.html` bằng trình duyệt để xem trang.
 
+## Tệp chính
+
+- `index.html`: Cấu trúc trang danh lam thắng cảnh và hộp thoại chi tiết.
+- `css/style.css`: Tùy chỉnh giao diện bổ sung cho Bootstrap.
+- `js/script.js`: Xử lý truyền dữ liệu vào hộp thoại khi nhấn xem chi tiết.
+
