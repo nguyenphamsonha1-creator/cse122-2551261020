@@ -50,3 +50,4 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 ## Nguồn ảnh
 
 - `sondoong`: https://img.tripi.vn/cdn-cgi/image/width=700,height=700/https://gcs.tripi.vn/public-tripi/tripi-feed/img/482754gfB/anh-mo-ta.png
+- `fansipan`: https://media-cdn-v2.laodong.vn/storage/newsportal/2020/1/9/777607/Dinh-Fansipan---Anh-.jpg
