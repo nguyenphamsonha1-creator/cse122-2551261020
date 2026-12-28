@@ -53,3 +53,8 @@ body {
     color: var(--primary);
     border-color: var(--border);
 }
+.page-item.active .page-link {
+    background-color: var(--primary);
+    border-color: var(--primary);
+    color: var(--on-accent);
+}
